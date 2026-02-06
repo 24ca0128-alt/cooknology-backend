@@ -1,0 +1,14 @@
+# ignore junk for faster docker builds
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.git/
+.DS_Store
